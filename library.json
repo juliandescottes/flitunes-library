@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAt": "2026-11-19T09:31:52.591Z",
+  "exportedAt": "2026-11-30T10:01:49.574Z",
   "genres": [
     {
       "id": "alt-rock",
@@ -883,7 +883,9 @@
       ],
       "artistSort": null,
       "year": null,
-      "genres": [],
+      "genres": [
+        "indie-folk"
+      ],
       "tags": [],
       "rating": null,
       "notes": "",
@@ -1257,7 +1259,9 @@
       ],
       "artistSort": null,
       "year": null,
-      "genres": [],
+      "genres": [
+        "indie-folk"
+      ],
       "tags": [],
       "rating": null,
       "notes": "",
@@ -2878,7 +2882,9 @@
       ],
       "artistSort": null,
       "year": null,
-      "genres": [],
+      "genres": [
+        "indie-folk"
+      ],
       "tags": [],
       "rating": null,
       "notes": "",
@@ -7116,7 +7122,9 @@
       ],
       "artistSort": null,
       "year": null,
-      "genres": [],
+      "genres": [
+        "indie-folk"
+      ],
       "tags": [],
       "rating": null,
       "notes": "",
@@ -11795,7 +11803,10 @@
       ],
       "artistSort": null,
       "year": 2014,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "j-rock"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 1,636 plays, 16/8 tracks, 2018-02-05 to 2025-03-11.",
@@ -11829,7 +11840,10 @@
       ],
       "artistSort": null,
       "year": 2019,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "j-rock"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 1,315 plays, 12/12 tracks, 2019-09-23 to 2023-01-27.",
@@ -12039,7 +12053,10 @@
       ],
       "artistSort": null,
       "year": 2019,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "j-rock"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 778 plays, 12/12 tracks, 2021-01-22 to 2026-02-02.",
@@ -12272,7 +12289,11 @@
       ],
       "artistSort": null,
       "year": 2017,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "post-rock",
+        "electronic"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 1,093 plays, 24/12 tracks, 2019-12-01 to 2026-10-18.",
@@ -13846,7 +13867,10 @@
       ],
       "artistSort": null,
       "year": 2018,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "j-rock"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 266 plays, 13/13 tracks, 2018-05-13 to 2020-01-09.",
@@ -14330,7 +14354,10 @@
       ],
       "artistSort": null,
       "year": 2023,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "j-rock"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 255 plays, 10/10 tracks, 2023-01-31 to 2026-08-05.",
@@ -14414,7 +14441,10 @@
       ],
       "artistSort": null,
       "year": 2023,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "j-rock"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 210 plays, 10/10 tracks, 2023-06-07 to 2026-08-14.",
@@ -14666,7 +14696,11 @@
       ],
       "artistSort": null,
       "year": 2014,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "post-rock",
+        "electronic"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 212 plays, 7/13 tracks, 2019-07-25 to 2026-04-28.",
@@ -14892,7 +14926,11 @@
       ],
       "artistSort": null,
       "year": 2019,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "post-rock",
+        "electronic"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 147 plays, 10/10 tracks, 2019-12-02 to 2026-02-18.",
@@ -16090,7 +16128,10 @@
       ],
       "artistSort": null,
       "year": 2015,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "j-rock"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 117 plays, 10/10 tracks, 2018-02-05 to 2019-12-26.",
@@ -16983,7 +17024,11 @@
       ],
       "artistSort": null,
       "year": 2011,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "post-rock",
+        "electronic"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 82 plays, 5/12 tracks, 2019-12-01 to 2026-04-28.",
@@ -17137,7 +17182,10 @@
       ],
       "artistSort": null,
       "year": 2021,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "j-rock"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 80 plays, 11/11 tracks, 2021-05-07 to 2022-09-07.",
@@ -24431,7 +24479,10 @@
       ],
       "artistSort": null,
       "year": 2021,
-      "genres": [],
+      "genres": [
+        "indie-rock",
+        "j-rock"
+      ],
       "tags": [],
       "rating": null,
       "notes": "Spotify history: 30 plays, 10/10 tracks, 2021-11-15 to 2022-11-03.",
@@ -46233,6 +46284,44 @@
       "spotify": "spotify:album:0jZGvTQzUpaJxdLZZEiKey",
       "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273837ed85e7172578203094eae",
       "addedAt": "2026-11-18T12:58:47.256Z"
+    },
+    {
+      "id": "01M8B9T2F1RNEZAKZMBVGJH3EY",
+      "title": "Pink Fog",
+      "artists": [
+        "STEREOGIRL"
+      ],
+      "artistSort": null,
+      "year": 2020,
+      "genres": [
+        "j-rock",
+        "indie-rock"
+      ],
+      "tags": [],
+      "rating": null,
+      "notes": "",
+      "spotify": "spotify:album:20lE4gDZ9h5pHD6qjIDgVJ",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273038f9caf48f9ff2a6b66f367",
+      "addedAt": "2026-11-26T06:48:40.161Z"
+    },
+    {
+      "id": "01M8BBNH8RZ5AX47W6KCMAB4MX",
+      "title": "white hot",
+      "artists": [
+        "simsiis"
+      ],
+      "artistSort": null,
+      "year": 2022,
+      "genres": [
+        "j-rock",
+        "indie-rock"
+      ],
+      "tags": [],
+      "rating": null,
+      "notes": "",
+      "spotify": "spotify:album:7yGTNyOd5FilSoWqcx8Yp1",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d0000b273da94997e6cc39a541ca19136",
+      "addedAt": "2026-11-26T07:21:08.632Z"
     }
   ]
 }
